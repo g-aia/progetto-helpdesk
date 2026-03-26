@@ -1,0 +1,26 @@
+# --- AMBIENTE VIRTUALE ---
+# Non carichiamo le librerie installate, ognuno le installerà sul proprio PC
+venv/
+env/
+ENV/
+
+# --- DATABASE ---
+# Non carichiamo i dati personali, i ticket di prova e le password
+*.sqlite3
+
+# --- PYTHON ---
+# File temporanei generati automaticamente da Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- IDE (PYCHARM / VS CODE) ---
+# Impostazioni personali del tuo editor di codice
+.idea/
+.vscode/
+
+# --- SISTEMA OPERATIVO ---
+# File spazzatura creati da Windows o Mac
+.DS_Store
+Thumbs.dbi8
